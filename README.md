@@ -46,7 +46,7 @@ These line up with what physical engineers expect.
 ## What's Next?
 I'm currently looking for my next challenge — ideally as a Data Scientist or Data Analyst , where manufacturing and energy companies are hungry for people who can bridge data and engineering. If you're working on predictive maintenance, condition monitoring, or just love running machinery, let's talk.
 
-📊 Tableau Dashboard: *[Your Tableau Public link]*
+📊 Tableau Dashboard: *https://turbofan-predictive-maintenance.streamlit.app/*
 
 🔗 [LinkedIn](https://www.linkedin.com/in/nedjemeddine-agti-072662316/)
 
